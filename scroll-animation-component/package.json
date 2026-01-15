@@ -1,0 +1,25 @@
+{
+  "name": "scroll-animation-component",
+  "version": "1.0.0",
+  "description": "A reusable React component for scroll-linked frame animations",
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+  "files": [
+    "src"
+  ],
+  "peerDependencies": {
+    "react": ">=18.0.0",
+    "react-dom": ">=18.0.0",
+    "framer-motion": ">=10.0.0"
+  },
+  "keywords": [
+    "react",
+    "scroll",
+    "animation",
+    "canvas",
+    "framer-motion",
+    "frame-sequence"
+  ],
+  "author": "",
+  "license": "MIT"
+}
